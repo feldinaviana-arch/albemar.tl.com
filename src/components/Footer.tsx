@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { Facebook, Linkedin, Instagram, Mail, Phone, MapPin } from "lucide-react";
 import { useI18n } from "@/i18n";
 import { COMPANY, PRODUCT_CATEGORIES } from "@/data/site";
+import logoAsset from "@/assets/albemar-logo.jpeg.asset.json";
 
 export function Footer() {
   const { t } = useI18n();
@@ -12,7 +13,7 @@ export function Footer() {
         <div>
           <div className="flex items-center gap-2.5">
             <img
-              src="/albemar-logo.jpeg"
+              src={logoAsset.url}
               alt={`${COMPANY.name} logo`}
               width={200}
               height={200}
